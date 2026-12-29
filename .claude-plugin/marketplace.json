@@ -1,0 +1,1 @@
+{"$schema":"https://anthropic.com/claude-code/marketplace.schema.json","name":"compra-mais-barato","owner":{"name":"Henrique Ragazzi","url":"https://compramaisbarato.com.br/conectar/"},"plugins":[{"description":"Skills de compra no Brasil com preço de hoje da Shopee, usando o conector Achados CMB do Compra Mais Barato.","name":"compra-mais-barato","source":"./"}]}
