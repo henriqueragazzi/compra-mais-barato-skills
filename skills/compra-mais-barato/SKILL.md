@@ -1,6 +1,6 @@
 ---
 name: compra-mais-barato
-description: Escolher produto para comprar no Brasil com preço de hoje da Shopee, usando o Compra Mais Barato. Use quando a pessoa pedir recomendação de compra, perguntar qual produto vale a pena, quiser algo até um orçamento (ex.: "air fryer até 400 reais"), comparar duas opções (A ou B), ou perguntar onde está mais barato. Entrega poucas escolhas com o motivo de cada uma, preço do dia, nota, vendas e link da loja.
+description: Escolher produto para comprar no Brasil com preço de hoje da Shopee, usando o Compra Mais Barato. Use quando a pessoa pedir recomendação de compra, perguntar qual produto vale a pena, quiser algo até um orçamento (por exemplo, "air fryer até 400 reais"), comparar duas opções (A ou B), ou perguntar onde está mais barato. Entrega poucas escolhas com o motivo de cada uma, preço do dia, nota, vendas e link da loja.
 ---
 
 # Compra Mais Barato — escolher produto
